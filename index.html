@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buldozer — Dev Project Manager</title>
+  <meta name="description" content="A self-hosted project manager built for developers. Track your work, launch Claude Code, and manage GitHub repos — all from one place." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <span class="nav-logo">Buldozer</span>
+      <a href="https://github.com/kubasCZE/buldozer-app" target="_blank" rel="noreferrer" class="nav-gh-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge">Open source · Self-hosted</div>
+      <h1 class="hero-title">Your dev projects.<br /><span class="accent">Finally under control.</span></h1>
+      <p class="hero-subtitle">
+        Buldozer is a self-hosted project manager built for developers.
+        Track your work, open folders, launch Claude Code, and manage GitHub repos — all from one clean dashboard.
+      </p>
+      <div class="hero-actions">
+        <a href="https://github.com/kubasCZE/buldozer-app" target="_blank" rel="noreferrer" class="btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          Download on GitHub
+        </a>
+        <a href="#features" class="btn-secondary">See features ↓</a>
+      </div>
+      <div class="hero-meta">
+        <span class="meta-pill">React + Node.js</span>
+        <span class="meta-pill">Airtable backend</span>
+        <span class="meta-pill">Runs locally</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREENSHOT -->
+  <section class="screenshot-section">
+    <div class="container">
+      <div class="screenshot-frame">
+        <div class="screenshot-bar">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+          <span class="screenshot-url">localhost:3000/my-projects</span>
+        </div>
+        <div class="screenshot-placeholder">
+          <img src="screenshot.png" alt="Buldozer dashboard screenshot" onerror="this.parentElement.classList.add('no-img')" />
+          <div class="screenshot-placeholder-text">
+            <span>📸</span>
+            <span>Drop screenshot.png here</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <p class="section-label">Features</p>
+      <h2 class="section-title">Everything a dev needs.<br />Nothing they don't.</h2>
+
+      <div class="features-grid">
+
+        <div class="feature-card">
+          <div class="feature-icon">⬡</div>
+          <h3>Project Dashboard</h3>
+          <p>All your projects at a glance. Filter by status — active, in development, paused, or archived. Drag and drop to reorder.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">⌂</div>
+          <h3>One-click Actions</h3>
+          <p>Open a project folder in Finder, copy its path to clipboard, or launch Claude Code — directly from the project card.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">⌥</div>
+          <h3>GitHub Integration</h3>
+          <p>Spin up a private GitHub repo and initialize a local git repo when creating a new project. No browser tab-switching needed.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">✓</div>
+          <h3>Per-project TODOs</h3>
+          <p>A lightweight task list for each project synced to Airtable. Check off, rename, or delete tasks without leaving the app.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">⟡</div>
+          <h3>Tech Stack Tags</h3>
+          <p>Tag each project with its technologies. See your stack distribution at a glance on the dashboard.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">✦</div>
+          <h3>Claude Code Ready</h3>
+          <p>Launch Claude Code in any project folder with a single click. Built by developers who use AI as part of their daily workflow.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works">
+    <div class="container">
+      <p class="section-label">How it works</p>
+      <h2 class="section-title">Self-hosted, simple setup.</h2>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">01</div>
+          <div class="step-body">
+            <h3>Clone the repo</h3>
+            <p>Download Buldozer from GitHub and install dependencies with <code>npm install</code>.</p>
+          </div>
+        </div>
+        <div class="step-divider"></div>
+        <div class="step">
+          <div class="step-number">02</div>
+          <div class="step-body">
+            <h3>Connect Airtable</h3>
+            <p>Create a free Airtable base, add your API key to <code>.env</code>, and your data lives where you own it.</p>
+          </div>
+        </div>
+        <div class="step-divider"></div>
+        <div class="step">
+          <div class="step-number">03</div>
+          <div class="step-body">
+            <h3>Run locally</h3>
+            <p>Start the app with <code>npm run dev</code>. Buldozer runs entirely on your machine — no cloud, no subscriptions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container">
+      <div class="cta-card">
+        <h2 class="cta-title">Ready to bulldoze the chaos?</h2>
+        <p class="cta-sub">Free and open source. No subscriptions. Runs on your machine.</p>
+        <a href="https://github.com/kubasCZE/buldozer-app" target="_blank" rel="noreferrer" class="btn-primary btn-lg">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          View on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">Buldozer</span>
+      <span class="footer-copy">Built with React, Node.js &amp; ✦ Claude Code</span>
+      <a href="https://github.com/kubasCZE/buldozer-app" target="_blank" rel="noreferrer" class="footer-gh">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </footer>
+
+</body>
+</html>
